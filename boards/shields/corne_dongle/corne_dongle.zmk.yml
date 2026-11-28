@@ -1,0 +1,5 @@
+file_format: "1"
+id: corne_dongle
+name: Corne Dongle
+type: shield
+requires: [seeed_xiao]
