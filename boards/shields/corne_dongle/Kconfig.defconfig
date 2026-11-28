@@ -1,0 +1,25 @@
+if SHIELD_CORNE_DONGLE
+
+config ZMK_KEYBOARD_NAME
+    default "Corne Dongle"
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+# Corne has two halves, so the dongle needs to talk to two peripherals.
+# ZMK defaults this to 1 (for a stock left/right split), which would
+# prevent the second half from ever connecting.
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+    default 2
+
+# peripherals (2) + host BT profiles (5)
+config BT_MAX_CONN
+    default 7
+
+config BT_MAX_PAIRED
+    default 7
+
+endif
